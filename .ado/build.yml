@@ -20,7 +20,7 @@ jobs:
 - job: 'Build'
   displayName: 'Build for testing'
 
-  pool: 'MC-Build-1ES-Azure-Pipeline-Linux'
+  pool: 'MC-Build-1ES-Minecraft-Linux'
   container:
     image: javaplatformacr.azurecr.io/mc-java-25-build-image
     endpoint: javaplatformacr-sc
